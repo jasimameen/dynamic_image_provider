@@ -1,50 +1,31 @@
-# Flutter Package: DynamicImageBuilder
+# Dynamic Image Provider
 
-DynamicImageBuilder is a Flutter package that allows you to fetch and display the favicon of a website.
+A Flutter widget that finds a website's favicon and shows it.
 
-## Features
+## Install
 
-- Fetches the favicon from a given URL.
-- Displays the favicon as an image.
+```yaml
+dependencies:
+  dynamic_image_provider:
+    git: https://github.com/jasimameen/dynamic_image_provider.git
+```
 
-## Installation
+## Use
 
-Add the following line to your `pubspec.yaml` file:
+```dart
+import 'package:dynamic_image_provider/dynamic_image_provider.dart';
 
-yaml dependencies: dynamic_image_builder: ^latest_version
+DynamicImageBuilder.fromWebUrlFav(webUrl: 'https://flutter.dev')
+```
 
-Replace `latest_version` with the latest version of the package.
+With a fixed size:
 
-Then, run the following command in your terminal:
+```dart
+const DynamicImageBuilder(path: 'https://flutter.dev', width: 32, height: 32)
+```
 
-bash flutter pub get
-
-
-## Usage
-
-To use DynamicImageBuilder, import the package in your Dart file:
-
-dart import 'package:dynamic_image_builder/dynamic_image_builder.dart';
-
-
-You can use the `DynamicImageBuilder.fromWebUrlFav` method to fetch and display the favicon of a website. Here is an example:
-
-dart DynamicImageBuilder.fromWebUrlFav(webUrl: "https://flutter.dev")
-
-
-In this example, the method fetches the favicon from the Flutter website and displays it.
-
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+It shows a spinner while it looks, and a default icon when the site has none.
 
 ## License
 
-[MIT](https://choosealicense.com/licenses/mit/)
-
-## Contact
-
-If you have any questions or suggestions, feel free to contact me.
-
-- GitHub: [jasimameen](https://github.com/jasimameen)
-- LinkedIn: [jasimameen](https://linkedin.com/in/jasimameen)
+[MIT](LICENSE)
